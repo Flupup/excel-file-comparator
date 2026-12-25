@@ -10,7 +10,7 @@ export default defineConfig({
       transformIndexHtml(html) {
         return html.replace(
           '<head>',
-          `<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; worker-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">`,
+          `<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; worker-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">`,
         )
       },
       closeBundle() {
